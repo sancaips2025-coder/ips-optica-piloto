@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="es-CO">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#c2185b">
+  <title>Piloto óptica IPS San Carlos</title>
+  <meta name="claude:search" content="Versión de prueba de una web institucional de salud con tienda óptica: servicios con botones para agendar por WhatsApp, catálogo de monturas con visor 360°, probador virtual y cotizador que separa montura y lentes. Diseño móvil en fucsia y azul.">
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./src/styles.css">
+</head>
+<body>
+  <div class="banner-prueba" role="note">Versión de prueba privada. No es la web oficial. Monturas y precios ficticios.</div>
+  <header class="top">
+    <a class="marca" href="#/">
+      <span class="marca-icono" aria-hidden="true">♥</span>
+      <span><strong>Grupo IPS</strong> San Carlos</span>
+    </a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="nav" aria-label="Abrir menú">☰</button>
+    <nav id="nav" class="nav" aria-label="Principal">
+      <a href="#/">Inicio</a>
+      <a href="#/servicios">Servicios</a>
+      <a href="#/tienda">Tienda óptica</a>
+      <a class="nav-cta" data-wa="Hola, quiero agendar una cita." href="#">Agendar</a>
+    </nav>
+  </header>
+  <main id="app" tabindex="-1"></main>
+  <footer class="pie">
+    <p><strong>Grupo IPS San Carlos</strong> · Le ponemos el corazón a tu salud</p>
+    <p>Cra 76C #110A-36, Barrio Santander, Medellín · +57 301 510 5986</p>
+    <p class="pie-nota">Prototipo aislado para pruebas internas. No reemplaza la web actual.</p>
+  </footer>
+  <nav class="barra-movil" aria-label="Acciones rápidas">
+    <a href="#/tienda">Explorar monturas</a>
+    <a class="primario" data-wa="Hola, quiero agendar una valoración de optometría." href="#">Agendar valoración</a>
+  </nav>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>

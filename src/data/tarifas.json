@@ -1,0 +1,21 @@
+{
+  "_aviso": "TARIFAS FICTICIAS DE PRUEBA. No son precios de Grupo IPS San Carlos. Deben reemplazarse por la lista aprobada por optometría y administración.",
+  "prueba": true,
+  "moneda": "COP",
+  "tiposLente": [
+    {"id": "monofocal", "nombre": "Monofocal (visión sencilla)", "precio": 150000, "requiereRevision": false, "nota": "Para ver de lejos o de cerca."},
+    {"id": "ocupacional", "nombre": "Ocupacional (computador y lectura)", "precio": 260000, "requiereRevision": true, "nota": "Depende de la fórmula y la distancia de trabajo."},
+    {"id": "progresivo", "nombre": "Progresivo (lejos, intermedio y cerca)", "precio": 450000, "requiereRevision": true, "nota": "Requiere toma de medidas por optometría."},
+    {"id": "sinformula", "nombre": "Sin fórmula (lente neutro / decorativo)", "precio": 60000, "requiereRevision": false, "nota": "Solo la montura con lente sin aumento."}
+  ],
+  "tratamientos": [
+    {"id": "antirreflejo", "nombre": "Antirreflejo", "precio": 70000},
+    {"id": "filtroazul", "nombre": "Filtro de luz azul", "precio": 90000},
+    {"id": "fotocromatico", "nombre": "Fotocromático (se oscurece al sol)", "precio": 160000}
+  ],
+  "reglasRevision": [
+    "Lentes ocupacionales y progresivos siempre pasan a revisión de optometría.",
+    "Si el cliente no tiene fórmula vigente, el valor de los lentes queda pendiente hasta la valoración.",
+    "Si la fórmula tiene graduación alta o astigmatismo alto (umbral a definir por optometría), el material del lente puede cambiar el precio."
+  ]
+}

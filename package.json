@@ -1,0 +1,26 @@
+{
+  "name": "ips-optica-piloto",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "glb": "node scripts/generar-glb.mjs",
+    "dev": "vite --host",
+    "build": "vite build",
+    "preview": "vite preview --host",
+    "preparar": "node scripts/preparar.mjs && node scripts/generar-glb.mjs",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "vite": "^8.4.4"
+  },
+  "dependencies": {
+    "@google/model-viewer": "^4.4.0",
+    "@mediapipe/tasks-vision": "^1.4.0",
+    "three": "^0.183.2"
+  },
+  "type": "module",
+  "private": true
+}

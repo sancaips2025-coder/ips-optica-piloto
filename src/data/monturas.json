@@ -1,0 +1,10 @@
+{
+  "_aviso": "MONTURAS DE PRUEBA. Modelos 3D procedurales originales y precios FICTICIOS. Reemplazar por 5 monturas reales del inventario de la IPS (fotos, SKU, medidas y precio aprobado).",
+  "monturas": [
+    {"sku": "PRUEBA-001", "nombre": "Aro Redondo Clásico", "forma": "redonda", "material": "Metal", "color": "#b08d57", "colorNombre": "Dorado", "metal": true, "lenteAncho_mm": 48, "lenteAlto_mm": 44, "puente_mm": 20, "patilla_mm": 140, "precioMontura": 180000, "stock": null, "genero": "Unisex"},
+    {"sku": "PRUEBA-002", "nombre": "Rectangular Ejecutiva", "forma": "rectangular", "material": "Acetato", "color": "#1b1f2a", "colorNombre": "Negro", "metal": false, "lenteAncho_mm": 54, "lenteAlto_mm": 38, "puente_mm": 18, "patilla_mm": 145, "precioMontura": 220000, "stock": null, "genero": "Unisex"},
+    {"sku": "PRUEBA-003", "nombre": "Ojo de Gato Fucsia", "forma": "gato", "material": "Acetato", "color": "#c2185b", "colorNombre": "Fucsia", "metal": false, "lenteAncho_mm": 52, "lenteAlto_mm": 40, "puente_mm": 17, "patilla_mm": 140, "precioMontura": 240000, "stock": null, "genero": "Mujer"},
+    {"sku": "PRUEBA-004", "nombre": "Aviador Ligero", "forma": "aviador", "material": "Metal", "color": "#8a9099", "colorNombre": "Plata", "metal": true, "lenteAncho_mm": 56, "lenteAlto_mm": 46, "puente_mm": 16, "patilla_mm": 145, "precioMontura": 260000, "stock": null, "genero": "Unisex"},
+    {"sku": "PRUEBA-005", "nombre": "Cuadrada Azul Noche", "forma": "cuadrada", "material": "Acetato", "color": "#1e3a8a", "colorNombre": "Azul", "metal": false, "lenteAncho_mm": 50, "lenteAlto_mm": 45, "puente_mm": 19, "patilla_mm": 140, "precioMontura": 200000, "stock": null, "genero": "Hombre"}
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "_aviso": "Textos provisionales basados en la web actual y las instrucciones del proyecto. Validar con la IPS antes de publicar (alcances, horarios, convenios).",
+  "whatsapp": "573015105986",
+  "servicios": [
+    {"id": "optometria", "nombre": "Optometría", "resumen": "Examen visual, fórmula de lentes, monturas y lentes oftálmicos.", "agenda": "Hola, quiero agendar una valoración de optometría.", "destacado": true},
+    {"id": "medicina", "nombre": "Medicina general", "resumen": "Consulta de medicina general para ti y tu familia.", "agenda": "Hola, quiero agendar una cita de medicina general."},
+    {"id": "odontologia", "nombre": "Odontología", "resumen": "Valoración y tratamientos odontológicos.", "agenda": "Hola, quiero agendar una cita de odontología."},
+    {"id": "psicologia", "nombre": "Psicología", "resumen": "Acompañamiento psicológico profesional.", "agenda": "Hola, quiero agendar una cita de psicología."},
+    {"id": "laboratorio", "nombre": "Toma de muestras de laboratorio", "resumen": "Toma de muestras para exámenes de laboratorio.", "agenda": "Hola, quiero información sobre toma de muestras de laboratorio."},
+    {"id": "medicasa", "nombre": "Medicasa", "resumen": "Medicina y toma de muestras a domicilio.", "agenda": "Hola, quiero información sobre Medicasa (atención a domicilio)."},
+    {"id": "especialistas", "nombre": "Especialistas por convenio", "resumen": "Atención con especialistas por convenio. Consulta qué especialidades están disponibles.", "agenda": "Hola, quiero saber qué especialistas tienen por convenio."}
+  ]
+}
