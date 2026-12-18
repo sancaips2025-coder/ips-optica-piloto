@@ -121,7 +121,7 @@ const vistas = {
       <video id="video" class="espejo" playsinline muted></video>
       <canvas id="foto" hidden></canvas>
       <canvas id="gl" class="espejo"></canvas>
-      <div class="estado" id="estado">Toca «Activar cámara» o usa una foto.</div>
+      <div class="estado" id="estado">Para un mejor resultado, quítate gafas, audífonos o gorra y ponte de frente con buena luz.</div>
       ${debug ? '<div class="metricas" id="metricas"></div>' : ''}
     </div>
     <div class="pila" style="max-width:640px;margin:14px auto 0">

@@ -47,4 +47,4 @@
 | Detección por cuadro | 15–22 ms (GPU) | — | — |
 | Clic «Activar cámara» → primera montura | 2,29 s (incluye aceptar permiso) | ≤8 s tras permiso | PASS |
 | Android (modelo no registrado) | funciona y sigue el rostro; sin cifras | — | PASS parcial |
-Observación: con audífonos puestos, las puntas de las patillas se ven por fuera de la cabeza; revisar oclusor con más casos (T05).
+Observación: con audífonos puestos, las puntas de las patillas se ven por fuera de la cabeza. Decisión de Santiago (18-dic): no se corrige; el probador pide quitarse gafas, audífonos y gorra antes de empezar.
