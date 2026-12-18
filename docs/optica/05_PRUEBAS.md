@@ -39,3 +39,12 @@
 | T11 | — | web actual no modificada | — | NOT_RUN |
 | T12 | 2026-12-18 | Chrome headless | 0 POST, 0 dominios externos en el probador | PASS |
 | T13, T14 | — | — | — | NOT_RUN |
+
+### Rendimiento iPhone 14 · Safari · 2026-12-18 (modo ?debug, capturas de Santiago)
+| Métrica | Medido | Presupuesto 08 | Estado |
+|---|---|---|---|
+| FPS render | 46–48 | ≥24 mediana | PASS |
+| Detección por cuadro | 15–22 ms (GPU) | — | — |
+| Clic «Activar cámara» → primera montura | 2,29 s (incluye aceptar permiso) | ≤8 s tras permiso | PASS |
+| Android (modelo no registrado) | funciona y sigue el rostro; sin cifras | — | PASS parcial |
+Observación: con audífonos puestos, las puntas de las patillas se ven por fuera de la cabeza; revisar oclusor con más casos (T05).

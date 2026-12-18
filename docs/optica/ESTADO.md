@@ -1,6 +1,6 @@
 # ESTADO · 2026-12-18 · checkpoint ciclo 1
 
-- **Fase / puerta:** G0 cumplida (diagnóstico + decisión reversible). G1 casi cumplida: probado con rostro real en iPhone 14 (seguimiento estable). Falta Android y medir FPS/arranque.
+- **Fase / puerta:** G0 cumplida (diagnóstico + decisión reversible). G1 cumplida: iPhone 14 a 46–48 FPS y 2,3 s a la primera montura; Android funciona (cifras pendientes). Siguiente: G2, una montura real.
 - **Repo / rama:** github.com/sancaips2025-coder/ips-optica-piloto, rama main. Prueba publicada: https://sancaips2025-coder.github.io/ips-optica-piloto/ (GitHub Actions → Pages).
 - **Arranque:** `npm ci && npm run preparar && npm test && npm run dev`.
 - **Funciona:** inicio con Servicios, tienda 5 SKU de prueba, 360°, probador (cámara/foto, local), cotizador con revisión.
