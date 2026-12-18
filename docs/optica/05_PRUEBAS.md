@@ -31,7 +31,8 @@
 | T01 | 2026-12-18 | Linux, Node 22, Vite 8.4.4 | build OK, 5/5 tests | PASS |
 | T02 | 2026-12-18 | Chrome headless, cámara simulada | inicia solo con clic, audio:false; denegado/no disponible no probados | PASS parcial |
 | T03 | 2026-12-18 | Chrome headless | al apagar, srcObject=null; salir de la página apaga la cámara (código) | PASS parcial |
-| T04/T05 | — | — | sin rostro real ni dispositivo | NOT_RUN |
+| T04 | 2026-12-18 | iPhone 14, Safari (Santiago) | montura bien ubicada, sigue giros de cabeza sin perder seguimiento; arranque lento; se veían a la vez «Activar» y «Apagar cámara» (corregido) | PASS (sin FPS medidos) |
+| T05 | — | — | varios rostros, gafas, luz | NOT_RUN |
 | T06 | 2026-12-18 | Chrome headless Pixel 7 | 360° carga y renderiza | PASS |
 | T08/T09 | 2026-12-18 | node --test | suma de líneas correcta; progresivo/sin fórmula → revisión | PASS |
 | T10, T15 | — | sin backend | — | NOT_RUN |

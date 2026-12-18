@@ -95,7 +95,7 @@ export async function montarProbador({ raiz, catalogo, skuInicial, glbUrl, debug
     escala = k === 1 ? escObj : escala + (escObj - escala) * k;
     if (mat) { if (k === 1) quat.copy(qObj); else quat.slerp(qObj, k); }
     ancla.position.copy(pos); ancla.quaternion.copy(quat); ancla.scale.setScalar(escala);
-    ajuste.scale.setScalar(Number(ajTam.value)); ajuste.position.set(0, Number(ajAlt.value), 0.008);
+    ajuste.scale.setScalar(Number(ajTam.value)); ajuste.position.set(0, Number(ajAlt.value) - 0.003, 0.008);
     ancla.visible = true;
     if (!tieneCara && !tPrimera && tInicio) tPrimera = performance.now() - tInicio;
     tieneCara = true;
@@ -118,7 +118,7 @@ export async function montarProbador({ raiz, catalogo, skuInicial, glbUrl, debug
   }
 
   async function asegurarLandmarker() {
-    decir('Cargando el probador… la primera vez puede tardar unos segundos.');
+    if (!landmarker) decir('Cargando el probador… la primera vez puede tardar unos segundos.');
     landmarkerPromesa ??= crearLandmarker(base);
     ({ lm: landmarker, delegate } = await landmarkerPromesa);
   }
@@ -170,10 +170,13 @@ export async function montarProbador({ raiz, catalogo, skuInicial, glbUrl, debug
     render();
   }
 
+  // Precarga del motor facial al abrir el probador (no usa la cámara): reduce la espera tras el permiso.
+  landmarkerPromesa ??= crearLandmarker(base);
+  landmarkerPromesa.catch(() => { landmarkerPromesa = null; });
   btnCam.addEventListener('click', activarCamara);
   btnStop.addEventListener('click', () => { detener(); decir('Cámara apagada.'); });
   archivo.addEventListener('change', () => usarFoto(archivo.files[0]));
-  const reAjustar = () => { if (modo === 'foto' && tieneCara) { ajuste.scale.setScalar(Number(ajTam.value)); ajuste.position.set(0, Number(ajAlt.value), 0.008); render(); } };
+  const reAjustar = () => { if (modo === 'foto' && tieneCara) { ajuste.scale.setScalar(Number(ajTam.value)); ajuste.position.set(0, Number(ajAlt.value) - 0.003, 0.008); render(); } };
   ajTam.addEventListener('input', reAjustar); ajAlt.addEventListener('input', reAjustar);
   const alOcultar = () => { if (document.hidden && modo === 'camara') { detener(); decir('Cámara apagada al salir de la página.'); } };
   document.addEventListener('visibilitychange', alOcultar);

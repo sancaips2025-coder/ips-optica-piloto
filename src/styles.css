@@ -86,3 +86,4 @@ label.opcion small{display:block;color:var(--gris)}
 .barra-movil a.primario{background:var(--fucsia);border-color:var(--fucsia);color:#fff}
 @media (min-width:761px){.barra-movil{display:none}body{padding-bottom:0}}
 @media (prefers-reduced-motion:reduce){*{scroll-behavior:auto !important;transition:none !important}}
+[hidden]{display:none !important}
